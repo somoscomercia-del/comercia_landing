@@ -86,12 +86,14 @@ const faqs = [
 const mailtoHref =
   'mailto:somoscomercia@gmail.com?subject=Solicitar%20acceso%20a%20la%20beta%20de%20ComercIA&body=Hola%20equipo%20de%20ComercIA,%0A%0AQuiero%20solicitar%20acceso%20a%20la%20beta.%0A%0ANombre%20del%20negocio:%0AGiro:%0ACiudad:%0ANumero%20de%20sucursales:%0AQue%20quiero%20entender%20mejor%20de%20mi%20negocio:%0A'
 
+const siteBase = import.meta.env.BASE_URL
+
 function App() {
   return (
     <div className="page-shell">
       <header className="topbar">
         <a className="brand" href="#inicio" aria-label="Ir al inicio de ComercIA">
-          <img src="/brand/logo.png" alt="Logo de ComercIA" />
+          <img src={`${siteBase}brand/logo.png`} alt="Logo de ComercIA" />
           <span>ComercIA</span>
         </a>
         <div className="topbar-actions">
@@ -195,7 +197,7 @@ function App() {
 
             <div className="hero-float hero-float-left">
               <img
-                src="/brand/mascota-archivo.png"
+                src={`${siteBase}brand/mascota-archivo.png`}
                 alt="Mascota de ComercIA con un archivo"
               />
               <div>
@@ -206,7 +208,7 @@ function App() {
 
             <div className="hero-float hero-float-right">
               <img
-                src="/brand/mascota-checklist.png"
+                src={`${siteBase}brand/mascota-checklist.png`}
                 alt="Mascota de ComercIA revisando resultados"
               />
               <div>
@@ -282,7 +284,7 @@ function App() {
 
             <aside className="benefits-visual">
               <img
-                src="/brand/mascota-normal.png"
+                src={`${siteBase}brand/mascota-normal.png`}
                 alt="Mascota de ComercIA"
                 className="benefits-mascot"
               />
@@ -351,7 +353,7 @@ function App() {
 
           <div className="beta-card">
             <img
-              src="/brand/mascota-celebrando.png"
+              src={`${siteBase}brand/mascota-celebrando.png`}
               alt="Mascota de ComercIA celebrando"
             />
             <div className="beta-card-content">
@@ -402,8 +404,12 @@ function App() {
       <footer className="site-footer">
         <span>ComercIA, decisiones claras para negocios reales.</span>
         <nav aria-label="Enlaces legales">
-          <a href="/politica-de-privacidad.html">Politica de privacidad</a>
-          <a href="/terminos-y-condiciones.html">Terminos y condiciones</a>
+          <a href={`${siteBase}politica-de-privacidad.html`}>
+            Politica de privacidad
+          </a>
+          <a href={`${siteBase}terminos-y-condiciones.html`}>
+            Terminos y condiciones
+          </a>
         </nav>
       </footer>
     </div>
