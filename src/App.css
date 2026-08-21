@@ -170,16 +170,16 @@
 }
 
 .hero-visual {
-  position: relative;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
   min-height: 620px;
-  display: flex;
   align-items: center;
-  justify-content: center;
 }
 
 .hero-card-main {
-  position: relative;
-  width: min(100%, 580px);
+  grid-column: 1 / -1;
+  width: 100%;
   padding: 28px;
   border: 1px solid rgba(21, 58, 115, 0.08);
   border-radius: 36px;
@@ -309,10 +309,10 @@
 }
 
 .hero-float {
-  position: absolute;
+  position: relative;
   align-items: center;
   gap: 14px;
-  max-width: 255px;
+  max-width: none;
   padding: 14px;
   border-radius: 24px;
   border: 1px solid var(--line);
@@ -338,14 +338,12 @@
 }
 
 .hero-float-left {
-  left: -10px;
-  bottom: 30px;
+  align-self: start;
   animation: bob 5.5s ease-in-out infinite;
 }
 
 .hero-float-right {
-  top: 56px;
-  right: -20px;
+  align-self: start;
   animation: bob 6.2s ease-in-out infinite reverse;
 }
 
@@ -650,15 +648,8 @@
   }
 
   .hero-visual {
-    min-height: 700px;
-  }
-
-  .hero-float-left {
-    left: 8px;
-  }
-
-  .hero-float-right {
-    right: 8px;
+    width: min(100%, 760px);
+    margin: 0 auto;
   }
 
   .closing-card {
@@ -692,7 +683,9 @@
 
   .hero-visual {
     min-height: auto;
-    padding-bottom: 220px;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    gap: 14px;
   }
 
   .hero-card-main,
@@ -709,23 +702,12 @@
   }
 
   .hero-float {
-    max-width: none;
-    width: calc(100% - 16px);
+    width: 100%;
   }
 
   .hero-float-left,
   .hero-float-right {
-    left: 8px;
-    right: 8px;
-  }
-
-  .hero-float-left {
-    bottom: 110px;
-  }
-
-  .hero-float-right {
-    top: auto;
-    bottom: 8px;
+    align-self: auto;
   }
 
   .benefits-visual {
