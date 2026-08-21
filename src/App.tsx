@@ -398,6 +398,14 @@ function App() {
           </div>
         </section>
       </main>
+
+      <footer className="site-footer">
+        <span>ComercIA, decisiones claras para negocios reales.</span>
+        <nav aria-label="Enlaces legales">
+          <a href="/politica-de-privacidad.html">Politica de privacidad</a>
+          <a href="/terminos-y-condiciones.html">Terminos y condiciones</a>
+        </nav>
+      </footer>
     </div>
   )
 }
